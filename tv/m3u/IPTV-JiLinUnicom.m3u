@@ -137,7 +137,7 @@ rtsp://139.215.98.88/PLTV/88888888/224/3221225510/100001000000000600000000000295
 rtsp://139.215.98.88/PLTV/88888888/224/3221225551/10000100000000060000000000049676_0.smil
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://gitee.com/nord-zhang/self-use-tv-logo/raw/master/TV-logo/辽宁卫视4K.png" group-title="卫视频道",辽宁卫视4K超高清
 rtsp://139.215.98.88/PLTV/88888888/224/3221225547/10000100000000060000000000049632_0.smil
-#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://gitee.com/nord-zhang/self-use-tv-logo/raw/master/TV-logo/重庆卫视4K.png" group-title="卫视频道",重庆卫视4K超高清
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://gitee.com/nord-zhang/self-use-tv-logo/raw/master/TV-logo/重庆卫视4K.png" group-title="卫视频道",重庆卫视4K超高清
 rtsp://139.215.98.88/PLTV/88888888/224/3221225532/10000100000000060000000000029588_0.smil
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://gitee.com/nord-zhang/self-use-tv-logo/raw/master/TV-logo/湖南卫视.png" group-title="卫视频道",湖南卫视
 rtsp://139.215.98.88/PLTV/88888888/224/3221225813/10000100000000060000000014274977_0.smil
